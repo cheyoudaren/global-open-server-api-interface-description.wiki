@@ -5,12 +5,12 @@
 ## Comm and Encryption Methods
 * [Comm and Encryption Methods](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Comm-and-Encryption-Methods)
 
-## 通用接口
+## Common Interface
 
-* [检查设备状态](https://github.com/cheyoudaren/global-open-server/wiki/%E6%A3%80%E6%9F%A5%E8%AE%BE%E5%A4%87%E7%8A%B6%E6%80%81)
-* [获取设备信息](https://github.com/cheyoudaren/global-open-server/wiki/%E8%8E%B7%E5%8F%96%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF)
-* [获取错误日志](https://github.com/cheyoudaren/global-open-server/wiki/%E8%8E%B7%E5%8F%96%E9%94%99%E8%AF%AF%E6%97%A5%E5%BF%97)
-* [读取设备的启动次数](https://github.com/cheyoudaren/global-open-server/wiki/%E8%AF%BB%E5%8F%96%E8%AE%BE%E5%A4%87%E7%9A%84%E5%90%AF%E5%8A%A8%E6%AC%A1%E6%95%B0)
+* [Check equipment status](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Check-equipment-status)
+* [Get device information](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Get-device-information)
+* [Get error log](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Get-error-log)
+* [Read the number of times of the device been started](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Read-the-number-of-times-of-the-device-been-started)
 
 ## 订单
 
