@@ -2,8 +2,8 @@
 
 * [HomePage](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/HomePage)
     
-## 通讯和加密方法
-* [通讯和加密方法](https://github.com/cheyoudaren/global-open-server/wiki/%E9%80%9A%E8%AE%AF%E5%92%8C%E5%8A%A0%E5%AF%86%E6%96%B9%E6%B3%95)
+## Comm and Encryption Methods
+* [Comm and Encryption Methods](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Comm-and-Encryption-Methods)
 
 ## 通用接口
 
