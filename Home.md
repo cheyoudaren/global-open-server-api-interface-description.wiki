@@ -12,9 +12,9 @@
 * [Get error log](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Get-error-log)
 * [Read the number of times of the device been started](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Read-the-number-of-times-of-the-device-been-started)
 
-## 订单
+## Order
 
-* [订单流转查询](https://github.com/cheyoudaren/global-open-server/wiki/%E8%AE%A2%E5%8D%95%E6%B5%81%E8%BD%AC%E6%9F%A5%E8%AF%A2)
+* [The query of order flow](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/The-query-of-order-flow)
 
 ## 往复式一代洗车机
 
