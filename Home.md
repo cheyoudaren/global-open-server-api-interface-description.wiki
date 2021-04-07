@@ -1,6 +1,6 @@
 ## HomePage
 
-* [HomePage](https://github.com/cheyoudaren/global-open-server/wiki/%E9%A6%96%E9%A1%B5)
+* [HomePage](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/HomePage)
     
 ## 通讯和加密方法
 * [通讯和加密方法](https://github.com/cheyoudaren/global-open-server/wiki/%E9%80%9A%E8%AE%AF%E5%92%8C%E5%8A%A0%E5%AF%86%E6%96%B9%E6%B3%95)
