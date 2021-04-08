@@ -31,7 +31,7 @@
 * [Start washing the car](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Start-washing-the-car)
 * [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Suspend)
 * [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Continue)
-* [Emergency stop the machine after it has been started](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E7%B4%A7%E6%80%A5%E5%81%9C%E6%AD%A2)
+* [Emergency stop the machine after it has been started](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Emergency-stop-the-machine-after-it-has-been-started)
 
 ## 往复式三代洗车机
 
