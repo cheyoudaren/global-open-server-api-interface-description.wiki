@@ -24,14 +24,14 @@
 * [Send car washer plan and start the machine at the same time](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Send-car-washer-plan-and-start-the-machine-at-the-same-time)
 * [Emergency stop the machine after it has been started](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Emergency-stop-the-machine-after-it-has-been-started)
 
-## 往复式二代洗车机
+## Rollover car washer 2
 
-* [概述](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E6%A6%82%E8%BF%B0)
-* [检查停车状态](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E6%A3%80%E6%9F%A5%E5%81%9C%E8%BD%A6%E7%8A%B6%E6%80%81)
-* [开始洗车](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E5%BC%80%E5%A7%8B%E6%B4%97%E8%BD%A6)
-* [暂停](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E6%9A%82%E5%81%9C)
-* [继续](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E7%BB%A7%E7%BB%AD)
-* [紧急停止](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E7%B4%A7%E6%80%A5%E5%81%9C%E6%AD%A2)
+* [Summary](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Rollover-car-washer-2-Summary)
+* [Check parking status](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Check-parking-status)
+* [Start washing the car](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Start-washing-the-car)
+* [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Suspend)
+* [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/R2-Continue)
+* [Emergency stop the machine after it has been started](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3-%E7%B4%A7%E6%80%A5%E5%81%9C%E6%AD%A2)
 
 ## 往复式三代洗车机
 
