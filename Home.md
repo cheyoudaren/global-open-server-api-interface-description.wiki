@@ -41,13 +41,13 @@
 * [Send car washer plan and start the machine at the same time](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F3%E4%BB%A3-%E4%B8%8B%E5%8F%91%E6%B4%97%E8%BD%A6%E6%96%B9%E6%A1%88%E5%B9%B6%E5%90%AF%E5%8A%A8%E6%9C%BA%E5%99%A8)
 * [Emergency stop the machine after it has been started](https://github.com/cheyoudaren/global-open-server/wiki/%E5%BE%80%E5%A4%8D%E5%BC%8F3%E4%BB%A3-%E5%90%AF%E5%8A%A8%E5%90%8E%E7%B4%A7%E6%80%A5%E5%81%9C%E6%AD%A2)
 
-## 隧道式一代洗车机
+## Tunnel car washer 1
 
-* [概述](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E6%A6%82%E8%BF%B0)
-* [下发洗车方案](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E4%B8%8B%E5%8F%91%E6%B4%97%E8%BD%A6%E6%96%B9%E6%A1%88)
-* [暂停](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E6%9A%82%E5%81%9C)
-* [继续](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E7%BB%A7%E7%BB%AD)
-* [复位](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E5%A4%8D%E4%BD%8D)
+* [Summary](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Summary)
+* [Send car washer plan](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Send-car-washer-plan)
+* [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Suspend)
+* [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Continue)
+* [Reset](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Reset)
 
 ## 小神龙二代洗车机
 
