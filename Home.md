@@ -81,22 +81,22 @@
 * [净水机1代刷卡流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%88%B7%E5%8D%A1%E6%B5%81%E7%A8%8B)
 * [无接触1代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E6%97%A0%E6%8E%A5%E8%A7%A6%E6%B4%97%E8%BD%A6%E6%9C%BA%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 
-## 回调
+## Callback
 
-* [概述](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E6%A6%82%E8%BF%B0)
-* [洗车完成](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E6%B4%97%E8%BD%A6%E5%AE%8C%E6%88%90)
-* [设备信息更新](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%96%B0)
-* [设备在线状态更新](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E5%9C%A8%E7%BA%BF%E7%8A%B6%E6%80%81%E6%9B%B4%E6%96%B0)
-* [设备故障通知](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E6%95%85%E9%9A%9C%E9%80%9A%E7%9F%A5)
-* [往复式1代3代无接触1代车辆位置变化](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%BE%80%E5%A4%8D%E5%BC%8F1%E4%BB%A33%E4%BB%A3%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3%E8%BD%A6%E8%BE%86%E4%BD%8D%E7%BD%AE%E5%8F%98%E5%8C%96)
-* [往复式2代车辆位置变化](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3%E8%BD%A6%E8%BE%86%E4%BD%8D%E7%BD%AE%E5%8F%98%E5%8C%96)
-* [隧道式1代洗车机车辆进入](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E6%B4%97%E8%BD%A6%E6%9C%BA%E8%BD%A6%E8%BE%86%E8%BF%9B%E5%85%A5)
-* [隧道式1代洗车机车辆被推出](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E6%B4%97%E8%BD%A6%E6%9C%BA%E8%BD%A6%E8%BE%86%E8%A2%AB%E6%8E%A8%E5%87%BA)
-* [净水机1代打水完成通知](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E6%89%93%E6%B0%B4%E5%AE%8C%E6%88%90%E9%80%9A%E7%9F%A5)
-* [净水机1代操作超时](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E6%93%8D%E4%BD%9C%E8%B6%85%E6%97%B6)
-* [净水机1代开始出水](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%BC%80%E5%A7%8B%E5%87%BA%E6%B0%B4)
-* [净水机1代刷卡成功后设备出水就绪通知](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%88%B7%E5%8D%A1%E6%88%90%E5%8A%9F%E5%90%8E%E8%AE%BE%E5%A4%87%E5%87%BA%E6%B0%B4%E5%B0%B1%E7%BB%AA%E9%80%9A%E7%9F%A5)
-* [净水机1代TDS上报](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3TDS%E4%B8%8A%E6%8A%A5)
+* [Summary](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E6%A6%82%E8%BF%B0)
+* [Finish washing the car](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E6%B4%97%E8%BD%A6%E5%AE%8C%E6%88%90)
+* [Equipment information update](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%96%B0)
+* [Device online-status update](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E5%9C%A8%E7%BA%BF%E7%8A%B6%E6%80%81%E6%9B%B4%E6%96%B0)
+* [Device fault notification](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E8%AE%BE%E5%A4%87%E6%95%85%E9%9A%9C%E9%80%9A%E7%9F%A5)
+* [Car position change for Rollover car washer 1,Rollover car washer 3 and Touchless car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%BE%80%E5%A4%8D%E5%BC%8F1%E4%BB%A33%E4%BB%A3%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3%E8%BD%A6%E8%BE%86%E4%BD%8D%E7%BD%AE%E5%8F%98%E5%8C%96)
+* [Car position change for Rollover car washer 2](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3%E8%BD%A6%E8%BE%86%E4%BD%8D%E7%BD%AE%E5%8F%98%E5%8C%96)
+* [Car entry for Tunnel car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E6%B4%97%E8%BD%A6%E6%9C%BA%E8%BD%A6%E8%BE%86%E8%BF%9B%E5%85%A5)
+* [Car rolled out for Tunnel car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E6%B4%97%E8%BD%A6%E6%9C%BA%E8%BD%A6%E8%BE%86%E8%A2%AB%E6%8E%A8%E5%87%BA)
+* [The notice of finish water purification for Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E6%89%93%E6%B0%B4%E5%AE%8C%E6%88%90%E9%80%9A%E7%9F%A5)
+* [The operation timed out for Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E6%93%8D%E4%BD%9C%E8%B6%85%E6%97%B6)
+* [Send out water for Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%BC%80%E5%A7%8B%E5%87%BA%E6%B0%B4)
+* [The notice of ready water of equipment after card swiping for Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%88%B7%E5%8D%A1%E6%88%90%E5%8A%9F%E5%90%8E%E8%AE%BE%E5%A4%87%E5%87%BA%E6%B0%B4%E5%B0%B1%E7%BB%AA%E9%80%9A%E7%9F%A5)
+* [TDS report of Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3TDS%E4%B8%8A%E6%8A%A5)
 
 ## 主动操作事件
 * [接口访问参数](https://github.com/cheyoudaren/global-open-server/wiki/%E6%8E%A5%E5%8F%A3%E8%AE%BF%E9%97%AE%E5%8F%82%E6%95%B0)
