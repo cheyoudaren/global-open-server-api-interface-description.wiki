@@ -49,15 +49,15 @@
 * [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Continue)
 * [Reset](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/T1-Reset)
 
-## 小神龙二代洗车机
+## Self service car washer 2
 
-* [开始洗车](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B0%8F%E7%A5%9E%E9%BE%992%E4%BB%A3-%E5%BC%80%E5%A7%8B%E6%B4%97%E8%BD%A6)
+* [Start washing the car](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/S2-Start-washing-the-car)
 
-## 净水机一代
+## Water purifier 1
 
-* [下发方案并锁定](https://github.com/cheyoudaren/global-open-server/wiki/%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3-%E4%B8%8B%E5%8F%91%E6%96%B9%E6%A1%88%E5%B9%B6%E9%94%81%E5%AE%9A)
-* [取消锁定](https://github.com/cheyoudaren/global-open-server/wiki/%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3-%E5%8F%96%E6%B6%88%E9%94%81%E5%AE%9A)
-* [手动开门](https://github.com/cheyoudaren/global-open-server/wiki/%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3-%E6%89%8B%E5%8A%A8%E5%BC%80%E9%97%A8)
+* [Send water purifier plan and lock the machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/W1-Send-water-purifier-plan-and-lock-the-machine)
+* [Unlock the machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/W1-Unlock-the-machine)
+* [Open the door by hand](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/W1-Open-the-door-by-hand)
 
 
 ## 无接触一代
