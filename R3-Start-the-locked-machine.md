@@ -16,7 +16,7 @@
 |time|Yes  |long |Time stamp   |
 |iotId |Yes  |long | Machine ID    |
 |orderId |Yes  |String | The order number in your system must be unique and the same as when it is locked.    |
-|obstacleMark |No |String   |Vehicle obstacle marking:Three digit 0 or 1 identification string, 1 for obstacles, 0 for no obstacles.first, the roof rack Second, front bumper Third, the spare tire rack For example, "100" stands for obstacles in the roof rack, "110" stands for obstacles in the bumper and roof, "000" stands for barrier free.    |
+|obstacleMark |No |String   |Vehicle obstacle marking:Three digit 0 or 1 identification string, 1 for obstacles, 0 for no obstacles.first, the roof rack. Second, front bumper. Third, the spare tire rack. For example, "100" stands for obstacles in the roof rack, "110" stands for obstacles in the bumper and roof, "000" stands for barrier free.    |
 
 #### Request example:
 
