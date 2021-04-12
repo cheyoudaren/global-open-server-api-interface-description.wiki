@@ -49,7 +49,7 @@ When the server receives the isok of 1, it will send water and lock the machine.
 	"callTime": 12345667890,
 	"iotId": 123456,
         "callType": "CAR_PLATE",
-	"carPlateNum": "京X123456"
+	"carPlateNum": "Beijing A123456"
 }
 ```
 
