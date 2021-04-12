@@ -16,11 +16,11 @@
 |iotId |Yes  |long | Machine ID    |
 |mark|Yes  |int| Scheme mark,Currently support 1,2,3    |
 |orderId |Yes  |String | The order number in your system must be unique.    |
-|obstacleMark |No  |String | 车辆障碍物标记：<br/>三位0或1标识字符串，1代表有障碍物，0代表无障碍物，第一位 前保险杠<br/>第二位 车顶行李架<br/>第三位 车后备胎架<br/>例如："100"代表保险杠有障碍物、"110"代表保险杠和车顶有障碍物、"000"代表无障碍    |
+|obstacleMark |No  |String | Vehicle obstacle marking:Three digit 0 or 1 identification string, 1 for obstacles, 0 for no obstacles.first, front bumper.Second, the roof rack.Third, the spare tire rack.For example, "100" stands for obstacles in the bumper, "110" stands for obstacles in the bumper and roof, "000" stands for barrier free.    |
 
-#### 请求示例:
+#### Request example:
 
-**请求JSON:**
+**Request JSON:**
 
 ```
 {
@@ -33,7 +33,7 @@
 }
 ```
 
-**返回JSON:**
+**Response JSON:**
 
 ```
 {
@@ -42,33 +42,33 @@
 }
 ```
 
-**错误示例:**
+**Error example:**
 
 ```
 {
   "code" : 20005,
-  "msg" : "设备ID不存在"
+  "msg" : "IotId does not exist"
 }
 ```
 
-#### 返回参数说明:
+#### Return Parameter Description:
 
-|参数名|类型|说明|
+|Parameter name|Type|Illustration|
 |:-----  |:-----|-----                           |
-|code |int   |错误ID 该值为0时表示没有错误  |
-|msg |String   |错误消息 当code不为0时此字段提示具体错误原因|
-|iotStatus |String   |如果操作成功,则返回READY 如果返回其他状态说明设备未<br/>就绪或操作失败 具体状态参见下表|
+|code |int   |Error ID, a value of 0 indicates no error.  |
+|msg |String   |Error message. When the code is not 0, this field prompts the specific error reason.|
+|iotStatus |String   |If the operation is successful, return ready. If other status is returned, the device is not ready or the operation failed. The specific status is shown in the table below.|
 
-#### 设备状态枚举:
+#### Device status enumeration:
 
-|字段|说明|
+|Field|Illustration|
 |:-----  |:-----      |
-|READY    |准备就绪|
-|NOT_READY    |未就绪|
-|WASHING    |洗车中|
-|OFFLINE    |离线|
-|CMD_ERROR    |命令不适用|
-|CAR_ERROR    |车没有停好|
-|NOT_ANSWER    |洗车机无响应|
-|LOCKING    |机器已经锁定|
-|ERROR    |错误|
+|READY    |Ready|
+|NOT_READY    |Not_ready|
+|WASHING    |Washing|
+|OFFLINE    |Offline|
+|CMD_ERROR    |The instruction does not apply|
+|CAR_ERROR    |The car not stop well|
+|NOT_ANSWER    |No response from car washer|
+|LOCKING    |The machine is locked|
+|ERROR    |Error|
