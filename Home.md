@@ -74,6 +74,7 @@
 ## Equipment workflow
 
 * [The workflow of Rollover car washer 1 and Rollover car washer 3](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%BE%80%E5%A4%8D%E5%BC%8F1%E4%BB%A33%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
+* [The workflow of Rollover car washer 1 and Rollover car washer 3](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/The-workflow-of-Rollover-car-washer-1-and-Rollover-car-washer-3)
 * [The workflow of Rollover car washer 2](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [The workflow of Self service car washer 2](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%B0%8F%E7%A5%9E%E9%BE%992%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [The workflow of Tunnel car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
