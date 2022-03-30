@@ -79,7 +79,7 @@
 * [The workflow of Tunnel car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/The-workflow-of-Tunnel-car-washer-1)
 * [The workflow of Water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/The-workflow-of-Water-purifier-1)
 * [Card swiping process of water purifier 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%88%B7%E5%8D%A1%E6%B5%81%E7%A8%8B)
-* [The workflow of touchless car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E6%97%A0%E6%8E%A5%E8%A7%A6%E6%B4%97%E8%BD%A6%E6%9C%BA%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
+* [The workflow of touchless car washer 1](https://github.com/cheyoudaren/global-open-server/wiki/The-workflow-of-touchless-car-washer-1)
 
 ## Callback
 
