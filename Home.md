@@ -73,6 +73,7 @@
 ## Touchless car washer 2
 
 * [Summary](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Summary)
+* [Check parking status](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Check-parking-status)
 * [Send car washer plan and lock the machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Send-car-washer-plan-and-lock-the-machine)
 * [Start the locked machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Start-the-locked-machine)
 * [Send car washer plan and start the machine at the same time](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Send-car-washer-plan-and-start-the-machine-at-the-same-time)
