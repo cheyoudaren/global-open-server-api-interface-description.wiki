@@ -1,6 +1,7 @@
 #### Brief description:
 
 - Car washer reset operation.
+- if washer is working,wash order will be cleared
 
 
 
