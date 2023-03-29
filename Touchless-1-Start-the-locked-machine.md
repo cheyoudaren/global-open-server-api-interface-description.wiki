@@ -8,17 +8,17 @@
 
 - https://SERVER_URL/api/open/v1/nt1/start
 
-#### 请求参数:
+#### Request parameters:
 
-|参数名|是否必须|类型|说明|
+|Parameter name|Required|Type|Illustration|
 |:----    |:---|:----- |-----   |
-|openId |是  |String |OpenID   |
-|time|是  |long |时间戳   |
-|iotId |是  |long | 设备ID    |
-|orderId |是  |String | 您系统中的订单号,确保唯一性,和锁定时相同    |
-#### 请求示例:
+|openId |Yes  |String |OpenID   |
+|time|Yes  |long |Time stamp   |
+|iotId |Yes  |long | Machine ID    |
+|orderId |Yes  |String | The order number in your system is unique.same as locked orderId   |
+#### Request example:
 
-**请求JSON:**
+**Request JSON:**
 
 ```
 {
@@ -38,34 +38,34 @@
 }
 ```
 
-**错误示例:**
+**Error example:**
 
 ```
 {
   "code" : 20005,
-  "msg" : "车辆停放错误"
+  "msg" : "IotId does not exist"
 }
 ```
 
-#### 返回参数说明:
+#### Return Parameter Description:
 
-|参数名|类型|说明|
+|Parameter name|Type|Illustration|
 |:-----  |:-----|-----                           |
-|code |int   |错误ID 该值为0时表示没有错误  |
-|msg |String   |错误消息 当code不为0时此字段提示具体错误原因|
-|iotStatus |String   |如果启动成功,则返回READY 如果返回其他状态说明设备未<br/>就绪或启动失败 具体状态参见下表|
+|code |int   |Error ID, a value of 0 indicates no error.  |
+|msg |String   |Error message. When the code is not 0, this field prompts the specific error reason.|
+|iotStatus |String   |If the lock is successful, return to ready. If other status is returned, the device is not ready or failed to lock.
+The specific status is shown in the table below.|
 
-#### 设备状态枚举:
+#### Device status enumeration:
 
-|字段|说明|
+|Field|Illustration|
 |:-----  |:-----      |
-|READY    |准备就绪|
-|NOT_READY    |未就绪|
-|WASHING    |洗车中|
-|OFFLINE    |离线|
-|CMD_ERROR    |命令不适用|
-|CAR_ERROR    |车没有停好|
-|NOT_ANSWER    |洗车机无响应|
-|LOCKING    |机器已经锁定|
-|NOT_LOCKING|洗车机未锁定|
-|ERROR    |错误|
+|READY    |Ready|
+|NOT_READY    |Not ready|
+|WASHING    |Washing|
+|OFFLINE    |Offline|
+|CMD_ERROR    |The instruction does not apply.|
+|CAR_ERROR    |The car not stop well.|
+|NOT_ANSWER    |No response from car washer.|
+|LOCKING    |The machine is locked.|
+|ERROR    |Error|
