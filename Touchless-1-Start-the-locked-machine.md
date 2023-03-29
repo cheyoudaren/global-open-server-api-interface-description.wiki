@@ -1,4 +1,4 @@
-#### 简要描述：
+#### Brief description：
 
 - We recommend checking that the device status is **LOCKING** before call this API
 - After successful locking, call this api to start the car washer
