@@ -1,10 +1,10 @@
 #### 简要描述：
 
-- 建议调取本接口前检查设备状态是否为**锁定中**
-- 锁定成功后调取本接口启动清洁程序
+- We recommend checking that the device status is **LOCKING** before call this API
+- After successful locking, call this api to start the car washer
 
 
-#### 请求URL:
+#### Request URL:
 
 - https://SERVER_URL/api/open/v1/nt1/start
 
@@ -29,7 +29,7 @@
 }
 ```
 
-**返回JSON:**
+**Response JSON:**
 
 ```
 {
