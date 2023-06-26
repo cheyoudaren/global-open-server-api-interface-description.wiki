@@ -69,6 +69,7 @@
 * [Unlock](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Unlock)
 * [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Suspend)
 * [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Continue)
+* [Reset](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Reset)
 
 ## Touchless car washer 2
 
