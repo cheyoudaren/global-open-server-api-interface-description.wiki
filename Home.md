@@ -66,10 +66,8 @@
 * [Send car washer plan and lock the machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Send-car-washer-plan-and-lock-the-machine)
 * [Start the locked machine](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Start-the-locked-machine)
 * [Send car washer plan and start the machine at the same time](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Send-car-washer-plan-and-start-the-machine-at-the-same-time)
-* [Unlock](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Unlock)
 * [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Suspend)
 * [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Continue)
-* [Reset](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-1-Reset)
 
 ## Touchless car washer 2
 
@@ -80,7 +78,6 @@
 * [Send car washer plan and start the machine at the same time](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Send-car-washer-plan-and-start-the-machine-at-the-same-time)
 * [Suspend](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Suspend)
 * [Continue](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Continue)
-* [Reset](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/Touchless-2-Reset)
 
 
 ## Equipment workflow
