@@ -5,6 +5,7 @@
 
 
 
+
 #### Request URL:
 
 - https://SERVER_URL/api/open/v1/sht2/start
