@@ -17,6 +17,7 @@
 |openId |Yes  |String |OpenID   |
 |time|Yes  |long |Time stamp   |
 |iotId |Yes  |long | Machine ID    |
+|orderId |Yes  |String | Same as working order.    |
 
 #### Request example:
 
@@ -26,7 +27,8 @@
 {
 	"openId": "rSZWWixs2CUbf0ih",
 	"time": 1613693307796,
-	"iotId": 10024
+	"iotId": 10024,
+	"orderId": "ORDER12345"
 }
 ```
 
