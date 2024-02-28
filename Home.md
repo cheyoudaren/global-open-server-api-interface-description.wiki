@@ -52,6 +52,7 @@
 ## Self service car washer 2
 
 * [Start washing the car](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/S2-Start-washing-the-car)
+* [Close washing order](https://github.com/cheyoudaren/global-open-server-api-interface-description/wiki/S2-Close-washing-order)
 
 ## Water purifier 1
 
